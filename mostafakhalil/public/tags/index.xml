@@ -6,13 +6,20 @@
     <description>Recent content in tags on Mostafa Khalil</description>
     <image>
       <title>Mostafa Khalil</title>
-      <url>http://localhost:1313/images/santorini-ai-generated.png</url>
-      <link>http://localhost:1313/images/santorini-ai-generated.png</link>
+      <url>http://localhost:1313/images/base.png</url>
+      <link>http://localhost:1313/images/base.png</link>
     </image>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 21 Jun 2026 13:52:23 +0200</lastBuildDate>
+    <lastBuildDate>Thu, 26 Nov 2026 03:33:28 +0100</lastBuildDate>
     <atom:link href="http://localhost:1313/tags/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>software-philosophy</title>
+      <link>http://localhost:1313/tags/software-philosophy/</link>
+      <pubDate>Thu, 26 Nov 2026 03:33:28 +0100</pubDate>
+      <guid>http://localhost:1313/tags/software-philosophy/</guid>
+      <description></description>
+    </item>
     <item>
       <title>ai-journey</title>
       <link>http://localhost:1313/tags/ai-journey/</link>
@@ -25,13 +32,6 @@
       <link>http://localhost:1313/tags/probability/</link>
       <pubDate>Sun, 21 Jun 2026 13:52:23 +0200</pubDate>
       <guid>http://localhost:1313/tags/probability/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>software-philosophy</title>
-      <link>http://localhost:1313/tags/software-philosophy/</link>
-      <pubDate>Wed, 27 May 2026 21:53:13 +0000</pubDate>
-      <guid>http://localhost:1313/tags/software-philosophy/</guid>
       <description></description>
     </item>
   </channel>

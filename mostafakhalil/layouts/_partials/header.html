@@ -3,7 +3,7 @@
         <div class="logo">
             {{- $label_text := (site.Params.label.text | default site.Title) }}
             {{- if site.Title }}
-            <a href="{{ "" | absLangURL }}" accesskey="h" title="{{ $label_text }} (Alt + H)">
+            <a href="{{ site.Home.RelPermalink }}" accesskey="h" title="{{ $label_text }} (Alt + H)">
                 {{- if or site.Params.label.iconLight site.Params.label.iconDark }}
                 {{/* Assumes iconLight and iconDark have the same extension */}}
                 {{- $img := or (resources.Get site.Params.label.iconLight) (resources.Get site.Params.label.iconDark) }}
